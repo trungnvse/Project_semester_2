@@ -1,0 +1,71 @@
+[1/5] cd /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/esp-idf/esptool_py && /home/trungnv/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/trungnv/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/partition_table/partition-table.bin /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/gateway_1.bin
+gateway_1.bin binary size 0xbf1b0 bytes. Smallest app partition is 0x100000 bytes. 0x40e50 bytes (25%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader/esp-idf/esptool_py && /home/trungnv/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/trungnv/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader/bootloader.bin
+Bootloader binary size 0x6580 bytes. 0xa80 bytes (9%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] cd /home/trungnv/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/trungnv/esp/esp-idf -D "SERIAL_TOOL=/home/trungnv/.espressif/python_env/idf5.4_py3.12_env/bin/python;;/home/trungnv/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build -P /home/trungnv/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 gateway_1.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.11.0
+Serial port /dev/ttyUSB0
+Connecting.....
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 3c:8a:1f:a8:63:2c
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000cffff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 25984 bytes to 16380...
+Writing at 0x00001000... (100 %)
+Wrote 25984 bytes (16380 compressed) at 0x00001000 in 0.6 seconds (effective 330.6 kbit/s)...
+Hash of data verified.
+Compressed 782768 bytes to 494731...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001cb28... (6 %)
+Writing at 0x000255a2... (9 %)
+Writing at 0x0003038c... (12 %)
+Writing at 0x00035dff... (16 %)
+Writing at 0x0003bc9c... (19 %)
+Writing at 0x000418a7... (22 %)
+Writing at 0x000470ed... (25 %)
+Writing at 0x0004cc23... (29 %)
+Writing at 0x000528d5... (32 %)
+Writing at 0x000585ea... (35 %)
+Writing at 0x0005e5af... (38 %)
+Writing at 0x00064163... (41 %)
+Writing at 0x00069e63... (45 %)
+Writing at 0x0006f0df... (48 %)
+Writing at 0x00074812... (51 %)
+Writing at 0x00079fcc... (54 %)
+Writing at 0x0007f3a1... (58 %)
+Writing at 0x00084873... (61 %)
+Writing at 0x0008a3f5... (64 %)
+Writing at 0x0008fc96... (67 %)
+Writing at 0x000957f8... (70 %)
+Writing at 0x0009b48d... (74 %)
+Writing at 0x000a0da3... (77 %)
+Writing at 0x000a9201... (80 %)
+Writing at 0x000b15aa... (83 %)
+Writing at 0x000b71af... (87 %)
+Writing at 0x000bcf1c... (90 %)
+Writing at 0x000c29f4... (93 %)
+Writing at 0x000c89d5... (96 %)
+Writing at 0x000cdcea... (100 %)
+Wrote 782768 bytes (494731 compressed) at 0x00010000 in 11.2 seconds (effective 558.0 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 720.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

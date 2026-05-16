@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/CMakeFiles/bootloader
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/CMakeFiles/bootloader.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/CMakeFiles/bootloader-complete.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

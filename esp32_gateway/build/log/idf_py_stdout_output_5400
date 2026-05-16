@@ -1,0 +1,174 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15748
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (31) boot: ESP-IDF v5.4.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Mar 31 2026 13:54:39[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1a5e0h (108000) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=0002a608 vaddr=3ff80000 size=0001ch (    28) load[0m
+[0;32mI (127) esp_image: segment 2: paddr=0002a62c vaddr=3ffb0000 size=03ef0h ( 16112) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=0002e524 vaddr=40080000 size=01af4h (  6900) load[0m
+[0;32mI (141) esp_image: segment 4: paddr=00030020 vaddr=400d0020 size=88614h (558612) map[0m
+[0;32mI (337) esp_image: segment 5: paddr=000b863c vaddr=40081af4 size=16b50h ( 93008) load[0m
+[0;32mI (384) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (385) boot: Disabling RNG early entropy source...[0m
+[0;32mI (395) cpu_start: Multicore app[0m
+[0;32mI (403) cpu_start: Pro cpu start user code[0m
+[0;32mI (403) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (404) app_init: Application information:[0m
+[0;32mI (404) app_init: Project name:     gateway_1[0m
+[0;32mI (408) app_init: App version:      1[0m
+[0;32mI (411) app_init: Compile time:     Mar 31 2026 13:54:32[0m
+[0;32mI (416) app_init: ELF file SHA256:  58024cb98...[0m
+[0;32mI (420) app_init: ESP-IDF:          v5.4.1[0m
+[0;32mI (424) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (428) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (432) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (436) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (442) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (447) heap_init: At 3FFB8698 len 00027968 (158 KiB): DRAM[0m
+[0;32mI (452) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (458) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (463) heap_init: At 40098644 len 000079BC (30 KiB): IRAM[0m
+[0;32mI (470) spi_flash: detected chip: generic[0m
+[0;32mI (472) spi_flash: flash io: dio[0m
+[0;33mW (475) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (488) main_task: Started on CPU0[0m
+[0;32mI (498) main_task: Calling app_main()[0m
+[0;32mI (498) GATEWAY: === ESP32 Gateway Starting ===[0m
+[0;32mI (498) GATEWAY: Template: DHT11 Monitor[0m
+[0;32mI (518) GATEWAY: UART2 initialized: TX=GPIO17, RX=GPIO16, Baud=115200[0m
+[0;32mI (538) wifi:wifi driver task: 3ffc0d6c, prio:23, stack:6656, core=0[0m
+[0;32mI (548) wifi:wifi firmware version: 79fa3f41ba[0m
+[0;32mI (548) wifi:wifi certification version: v7.0[0m
+[0;32mI (548) wifi:config NVS flash: enabled[0m
+[0;32mI (548) wifi:config nano formatting: disabled[0m
+[0;32mI (558) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (558) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (558) wifi:Init management short buffer num: 32[0m
+[0;32mI (568) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (568) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (578) wifi:Init static rx buffer num: 10[0m
+[0;32mI (578) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (588) wifi_init: rx ba win: 6[0m
+[0;32mI (588) wifi_init: accept mbox: 6[0m
+[0;32mI (588) wifi_init: tcpip mbox: 32[0m
+[0;32mI (588) wifi_init: udp mbox: 6[0m
+[0;32mI (598) wifi_init: tcp mbox: 6[0m
+[0;32mI (598) wifi_init: tcp tx win: 5760[0m
+[0;32mI (598) wifi_init: tcp rx win: 5760[0m
+[0;32mI (598) wifi_init: tcp mss: 1440[0m
+[0;32mI (608) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (608) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (618) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (698) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (718) wifi:mode : sta (3c:8a:1f:a8:63:2c)[0m
+[0;32mI (718) wifi:enable tsf[0m
+[0;32mI (718) GATEWAY: Connecting to WiFi: FPT 5G ...[0m
+[0;32mI (738) wifi:new:<4,0>, old:<1,0>, ap:<255,255>, sta:<4,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (738) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (968) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1048) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1208) wifi:connected with FPT 5G, aid = 25, channel 4, BW20, bssid = fc:57:03:f3:c9:3c[0m
+[0;32mI (1208) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (1208) wifi:pm start, type: 1[0m
+
+[0;32mI (1208) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1248) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1278) wifi:<ba-add>idx:0 (ifx:0, fc:57:03:f3:c9:3c), tid:0, ssn:3, winSize:64[0m
+[0;32mI (2358) esp_netif_handlers: sta ip: 192.168.1.14, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2358) GATEWAY: WiFi connected! IP: 192.168.1.14[0m
+[0;32mI (2358) GATEWAY: WiFi OK![0m
+[0;32mI (2358) GATEWAY: UART task started - waiting for STM32 data...[0m
+[0;32mI (2368) GATEWAY: Blynk task started[0m
+[0;33mW (2368) GATEWAY: No data from STM32 yet...[0m
+[0;32mI (2368) GATEWAY: === All tasks started ===[0m
+[0;32mI (2378) main_task: Returned from app_main()[0m
+[0;32mI (2468) GATEWAY: STM32 → ESP32: T:32,H:69[0m
+[0;32mI (2468) GATEWAY: Parsed: Temp=32°C, Humi=69%[0m
+[0;32mI (3868) GATEWAY: STM32 → ESP32: T:32,H:69[0m
+[0;32mI (3868) GATEWAY: Parsed: Temp=32°C, Humi=69%[0m
+[0;32mI (5868) GATEWAY: STM32 → ESP32: T:32,H:69[0m
+[0;32mI (5868) GATEWAY: Parsed: Temp=32°C, Humi=69%[0m
+[0;32mI (7868) GATEWAY: STM32 → ESP32: T:32,H:69[0m
+[0;32mI (7868) GATEWAY: Parsed: Temp=32°C, Humi=69%[0m
+[0;32mI (9868) GATEWAY: STM32 → ESP32: T:32,H:69[0m
+[0;32mI (9868) GATEWAY: Parsed: Temp=32°C, Humi=69%[0m
+[0;32mI (11868) GATEWAY: STM32 → ESP32: T:32,H:69[0m
+[0;32mI (11868) GATEWAY: Parsed: Temp=32°C, Humi=69%[0m
+[0;32mI (12438) wifi:<ba-add>idx:1 (ifx:0, fc:57:03:f3:c9:3c), tid:1, ssn:1, winSize:64[0m
+[0;32mI (12588) GATEWAY: Blynk updated: Temp=32°C, Humi=69%[0m
+[0;32mI (13858) GATEWAY: STM32 → ESP32: T:32,H:75[0m
+[0;32mI (13858) GATEWAY: Parsed: Temp=32°C, Humi=75%[0m
+[0;32mI (15868) GATEWAY: STM32 → ESP32: T:33,H:94[0m
+[0;32mI (15868) GATEWAY: Parsed: Temp=33°C, Humi=94%[0m
+[0;32mI (17868) GATEWAY: STM32 → ESP32: T:33,H:96[0m
+[0;32mI (17868) GATEWAY: Parsed: Temp=33°C, Humi=96%[0m
+[0;32mI (19858) GATEWAY: STM32 → ESP32: T:33,H:96[0m
+[0;32mI (19858) GATEWAY: Parsed: Temp=33°C, Humi=96%[0m
+[0;32mI (21868) GATEWAY: STM32 → ESP32: T:33,H:96[0m
+[0;32mI (21868) GATEWAY: Parsed: Temp=33°C, Humi=96%[0m
+[0;32mI (22968) GATEWAY: Blynk updated: Temp=33°C, Humi=96%[0m
+[0;32mI (23868) GATEWAY: STM32 → ESP32: T:33,H:96[0m
+[0;32mI (23868) GATEWAY: Parsed: Temp=33°C, Humi=96%[0m
+[0;32mI (25858) GATEWAY: STM32 → ESP32: T:33,H:96[0m
+[0;32mI (25858) GATEWAY: Parsed: Temp=33°C, Humi=96%[0m
+[0;32mI (27868) GATEWAY: STM32 → ESP32: T:33,H:96[0m
+[0;32mI (27868) GATEWAY: Parsed: Temp=33°C, Humi=96%[0m
+[0;32mI (29868) GATEWAY: STM32 → ESP32: T:33,H:95[0m
+[0;32mI (29868) GATEWAY: Parsed: Temp=33°C, Humi=95%[0m
+[0;32mI (31868) GATEWAY: STM32 → ESP32: T:33,H:95[0m
+[0;32mI (31868) GATEWAY: Parsed: Temp=33°C, Humi=95%[0m
+[0;32mI (33258) GATEWAY: Blynk updated: Temp=33°C, Humi=95%[0m
+[0;32mI (33868) GATEWAY: STM32 → ESP32: T:33,H:94[0m
+[0;32mI (33868) GATEWAY: Parsed: Temp=33°C, Humi=94%[0m
+[0;32mI (35858) GATEWAY: STM32 → ESP32: T:33,H:94[0m
+[0;32mI (35858) GATEWAY: Parsed: Temp=33°C, Humi=94%[0m
+[0;32mI (37868) GATEWAY: STM32 → ESP32: T:33,H:93[0m
+[0;32mI (37868) GATEWAY: Parsed: Temp=33°C, Humi=93%[0m
+[0;32mI (39868) GATEWAY: STM32 → ESP32: T:33,H:92[0m
+[0;32mI (39868) GATEWAY: Parsed: Temp=33°C, Humi=92%[0m
+[0;32mI (41858) GATEWAY: STM32 → ESP32: T:33,H:91[0m
+[0;32mI (41858) GATEWAY: Parsed: Temp=33°C, Humi=91%[0m
+[0;32mI (43538) GATEWAY: Blynk updated: Temp=33°C, Humi=91%[0m
+[0;32mI (43868) GATEWAY: STM32 → ESP32: T:33,H:90[0m
+[0;32mI (43868) GATEWAY: Parsed: Temp=33°C, Humi=90%[0m
+[0;32mI (45868) GATEWAY: STM32 → ESP32: T:33,H:90[0m
+[0;32mI (45868) GATEWAY: Parsed: Temp=33°C, Humi=90%[0m
+[0;32mI (47858) GATEWAY: STM32 → ESP32: T:33,H:90[0m
+[0;32mI (47858) GATEWAY: Parsed: Temp=33°C, Humi=90%[0m
+[0;32mI (49868) GATEWAY: STM32 → ESP32: T:33,H:89[0m
+[0;32mI (49868) GATEWAY: Parsed: Temp=33°C, Humi=89%[0m
+[0;32mI (51868) GATEWAY: STM32 → ESP32: T:33,H:88[0m
+[0;32mI (51868) GATEWAY: Parsed: Temp=33°C, Humi=88%[0m
+[0;32mI (53858) GATEWAY: STM32 → ESP32: T:33,H:86[0m
+[0;32mI (53858) GATEWAY: Parsed: Temp=33°C, Humi=86%[0m
+[0;32mI (53988) GATEWAY: Blynk updated: Temp=33°C, Humi=88%[0m
+[0;32mI (55868) GATEWAY: STM32 → ESP32: T:33,H:85[0m
+[0;32mI (55868) GATEWAY: Parsed: Temp=33°C, Humi=85%[0m
+[0;32mI (57858) GATEWAY: STM32 → ESP32: T:33,H:84[0m
+[0;32mI (57858) GATEWAY: Parsed: Temp=33°C, Humi=84%[0m
+[0;32mI (59868) GATEWAY: STM32 → ESP32: T:33,H:83[0m
+[0;32mI (59868) GATEWAY: Parsed: Temp=33°C, Humi=83%[0m
+[0;32mI (61868) GATEWAY: STM32 → ESP32: T:33,H:81[0m
+[0;32mI (61868) GATEWAY: Parsed: Temp=33°C, Humi=81%[0m

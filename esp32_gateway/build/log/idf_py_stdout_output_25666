@@ -1,0 +1,18 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader/esp-idf/esptool_py && /home/trungnv/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/trungnv/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader/bootloader.bin
+Bootloader binary size 0x6580 bytes. 0xa80 bytes (9%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/gateway_1.c.obj
+[5/9] Linking C static library esp-idf/main/libmain.a
+[6/9] Generating ld/sections.ld
+warning: config BTDM_CTRL_CONTROLLER_DEBUG_MODE_1 (defined at /home/trungnv/esp/esp-idf/components/bt/controller/esp32/Kconfig.in:537) has a "visible if" option, which is not supported for configs
+[7/9] Linking CXX executable gateway_1.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.11.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/gateway_1.bin
+[9/9] cd /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/esp-idf/esptool_py && /home/trungnv/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/trungnv/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/partition_table/partition-table.bin /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/gateway_1.bin
+gateway_1.bin binary size 0xbf1a0 bytes. Smallest app partition is 0x100000 bytes. 0x40e60 bytes (25%) free.

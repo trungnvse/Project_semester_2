@@ -1,0 +1,2 @@
+source /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader/gdbinit/symbols
+source /home/trungnv/Documents/FPT_University/ESP32/exercise/gateway_1/build/bootloader/gdbinit/connect
